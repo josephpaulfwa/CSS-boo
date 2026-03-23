@@ -1,0 +1,104 @@
+/* --- CSS VARIABLES (Brand Style Guide) --- */
+:root {
+    --bs-body-bg: burlywood; 
+    --bs-body-color: #333; 
+    --bs-font-sans-serif: 'Inter', sans-serif;
+    --brand-beige: beige;
+    --brand-brown: brown;
+}
+
+body {
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+    font-family: var(--bs-font-sans-serif);
+    padding-top: 80px; 
+}
+
+/* --- REUSABLE GLASS EFFECT --- */
+.glass-panel {
+    background: rgba(222, 220, 220, 0.4); 
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+/* --- NAVBAR STYLING --- */
+.navbar {
+    background-color: rgba(222, 220, 220, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 2px solid var(--brand-beige);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.brand-accent {
+    color: bisque; 
+}
+
+.nav-link {
+    color: rgba(255, 255, 255, 0.7) !important;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: white !important;
+}
+
+/* --- CUSTOM BUTTONS --- */
+.btn-primary {
+    background: linear-gradient(135deg, var(--brand-beige), var(--brand-brown));
+    border: none;
+    font-weight: 600;
+    box-shadow: 0 4px 15px burlywood; 
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px bisque;
+    background: brown; 
+    color: white;
+}
+
+
+.btn-outline-dark:hover {
+    background-color: brown;
+    color: white;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    min-height: calc(100vh - 80px); 
+}
+
+.hero-visual {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- SERVICES CARDS --- */
+.service-card {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.card-icon i {
+    background: -webkit-linear-gradient(135deg, var(--brand-beige), var(--brand-brown));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
